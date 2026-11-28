@@ -13,6 +13,7 @@ My interests lie at the intersection of **Data Engineering, Artificial Intellige
 - FastAPI, Streamlit
 - Power BI
 - Git & GitHub
+- Microsoft Azure
 
 ## 🚀 Some things I've built
 
